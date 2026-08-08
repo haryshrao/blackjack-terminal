@@ -1,6 +1,11 @@
 **Discription:** 
+
 Terminal Blackjack (Python)
 A sleek, command-line version of the classic casino game Blackjack, built with Python. This project demonstrates the use of Object-Oriented Programming (OOP), handling game logic, and user input validation.
+
+**What is Blackjack?**
+
+Blackjack is a popular casino card game where the main goal is to get a hand value as close to **21 as possible without going over 21**. The player competes against the dealer rather than other players. Number cards have their face value, **J, Q, and K are worth 10**, and an **Ace can be worth either 1 or 11** depending on which value is more beneficial. The player can choose to **Hit** to receive another card or **Stand** to keep their current hand. After the player stands, the dealer draws cards according to fixed rules, usually hitting until reaching at least **17**. The player wins by having a higher score than the dealer without exceeding 21, or if the dealer goes over 21.
 
 **🚀 Features**
 
