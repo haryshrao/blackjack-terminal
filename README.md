@@ -44,3 +44,27 @@ Deck: Manages the 52-card deck, including shuffling and dealing.
 Hand: Calculates scores and manages the cards held by the player/dealer.
 
 Game: Controls the main loop, win conditions, and user interaction.
+
+## 🧠 How the Code Works
+
+The application follows an Object-Oriented architecture where each module handles a specific component of the game loop:
+
+```text
+       ┌───────────┐
+       │   Card    │ (Rank & Suit)
+       └─────┬─────┘
+             │ builds
+             ▼
+       ┌───────────┐
+       │   Deck    │ (52 Cards: Shuffle & Deal)
+       └─────┬─────┘
+             │ deals into
+             ▼
+       ┌───────────┐
+       │   Hand    │ (Calculates Score & Smart Ace Logic)
+       └─────┬─────┘
+             │ managed by
+             ▼
+       ┌───────────┐
+       │   Game    │ (Orchestrates Loop, Dealer AI & Output)
+       └───────────┘
